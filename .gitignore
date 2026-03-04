@@ -1,0 +1,12 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars  # Solo si contiene datos sensibles
+*.tfplan
+crash.log
+
+# AWS
+.aws/
+*.pem
